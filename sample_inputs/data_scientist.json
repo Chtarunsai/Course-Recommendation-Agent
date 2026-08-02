@@ -1,0 +1,31 @@
+{
+  "studentProfile": {
+    "name": "Priya Sharma",
+    "qualification": "B.Sc Statistics & Mathematics",
+    "passoutYear": "2023",
+    "interestedField": "Data Science & Analytics"
+  },
+  "diagnosticInput": {
+    "targetRole": {
+      "id": "data-scientist",
+      "title": "Data Scientist & Analytics Lead",
+      "description": "Transforms raw enterprise data into predictive models and actionable business strategies."
+    },
+    "userSkills": {
+      "Python": 2,
+      "JavaScript / TypeScript": 0,
+      "HTML & Modern CSS": 1,
+      "Machine Learning Algorithms": 1,
+      "React / Next.js": 0,
+      "SQL & Database Design": 3,
+      "Git & GitHub": 2,
+      "PyTorch / TensorFlow": 0,
+      "Deep Learning & LLMs": 0,
+      "System Architecture & APIs": 0
+    },
+    "weeklyHours": 10,
+    "budgetPreference": "Free",
+    "learningStyle": "Video & Exercises",
+    "promptQuery": "I have a strong math background and know basic SQL. I want free courses to master Python for Data Science and Machine Learning."
+  }
+}

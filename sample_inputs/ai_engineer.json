@@ -1,0 +1,31 @@
+{
+  "studentProfile": {
+    "name": "Alex Rivera",
+    "qualification": "B.Tech Computer Science",
+    "passoutYear": "2024",
+    "interestedField": "AI & Machine Learning"
+  },
+  "diagnosticInput": {
+    "targetRole": {
+      "id": "ai-engineer",
+      "title": "AI & Machine Learning Engineer",
+      "description": "Designs, trains, and deploys deep neural networks, LLMs, and intelligent autonomous systems."
+    },
+    "userSkills": {
+      "Python": 3,
+      "JavaScript / TypeScript": 2,
+      "HTML & Modern CSS": 4,
+      "Machine Learning Algorithms": 1,
+      "React / Next.js": 1,
+      "SQL & Database Design": 2,
+      "Git & GitHub": 3,
+      "PyTorch / TensorFlow": 0,
+      "Deep Learning & LLMs": 0,
+      "System Architecture & APIs": 1
+    },
+    "weeklyHours": 12,
+    "budgetPreference": "Any",
+    "learningStyle": "Project-Based",
+    "promptQuery": "I have basic Python knowledge and want to become a full-fledged AI Engineer focusing on Deep Learning and LLMs in 6 months."
+  }
+}

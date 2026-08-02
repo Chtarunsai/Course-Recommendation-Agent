@@ -1,0 +1,32 @@
+{
+  "student": "David Chen",
+  "targetRole": "UI/UX & Product Design Lead",
+  "readinessScore": 18,
+  "skillGapAnalysis": {
+    "Figma & Prototyping": { "current": 0, "required": 9, "gap": 9 },
+    "UX Research & Design Systems": { "current": 0, "required": 8, "gap": 8 },
+    "HTML & Modern CSS": { "current": 2, "required": 6, "gap": 4 }
+  },
+  "recommendedCourseOrder": [
+    {
+      "step": 1,
+      "courseId": "des-01",
+      "title": "Google UX Design Professional Certificate",
+      "provider": "Coursera / Google",
+      "duration": "6 months (10 hrs/week)",
+      "prerequisitesMissing": ["None"],
+      "whyRecommended": "Covers user research, wireframing, usability testing, and building 3 complete portfolio case studies."
+    },
+    {
+      "step": 2,
+      "courseId": "des-02",
+      "title": "Figma UI/UX Essentials",
+      "provider": "Udemy / Daniel Walter Scott",
+      "duration": "14 hours",
+      "prerequisitesMissing": ["None"],
+      "whyRecommended": "Master auto-layout, interactive components, micro-animations, and developer handoff specs in Figma."
+    }
+  ],
+  "estimatedCompletionTimeline": "4 Months (at 10 hours/week)",
+  "careerAdvice": "Build a clean portfolio website on Framer or Webflow featuring 2 end-to-end UX case studies detailing your problem statements, user wireframes, and high-fidelity Figma prototypes."
+}

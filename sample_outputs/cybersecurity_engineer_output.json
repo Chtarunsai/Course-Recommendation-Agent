@@ -1,0 +1,33 @@
+{
+  "student": "Elena Rostova",
+  "targetRole": "Cybersecurity & Ethical Hacking Specialist",
+  "readinessScore": 30,
+  "skillGapAnalysis": {
+    "Network Security & Protocols": { "current": 2, "required": 8, "gap": 6 },
+    "Penetration Testing": { "current": 0, "required": 8, "gap": 8 },
+    "System Architecture & APIs": { "current": 2, "required": 7, "gap": 5 },
+    "Python Scripting": { "current": 2, "required": 6, "gap": 4 }
+  },
+  "recommendedCourseOrder": [
+    {
+      "step": 1,
+      "courseId": "sec-01",
+      "title": "Google Cybersecurity Professional Certificate",
+      "provider": "Coursera / Google",
+      "duration": "6 months (7 hrs/week)",
+      "prerequisitesMissing": ["None"],
+      "whyRecommended": "Foundational training in Linux CLI, SIEM tools (Splunk), Python security scripting, and incident response."
+    },
+    {
+      "step": 2,
+      "courseId": "sec-02",
+      "title": "CompTIA Security+ Exam Prep",
+      "provider": "Udemy / Jason Dion",
+      "duration": "25 hours",
+      "prerequisitesMissing": ["Network+ concepts"],
+      "whyRecommended": "Prepares directly for the globally recognized CompTIA Security+ certification exam."
+    }
+  ],
+  "estimatedCompletionTimeline": "5 Months (at 8 hours/week)",
+  "careerAdvice": "Participate actively in TryHackMe and HackTheBox labs. Aim for Security+ or eJPT certifications before applying for SOC Analyst positions."
+}

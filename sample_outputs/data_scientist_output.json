@@ -1,0 +1,42 @@
+{
+  "student": "Priya Sharma",
+  "targetRole": "Data Scientist & Analytics Lead",
+  "readinessScore": 28,
+  "skillGapAnalysis": {
+    "Python": { "current": 2, "required": 8, "gap": 6 },
+    "SQL & Database Design": { "current": 3, "required": 8, "gap": 5 },
+    "Machine Learning Algorithms": { "current": 1, "required": 8, "gap": 7 },
+    "Data Cleaning & Pandas": { "current": 1, "required": 8, "gap": 7 }
+  },
+  "recommendedCourseOrder": [
+    {
+      "step": 1,
+      "courseId": "data-01",
+      "title": "Google Data Analytics Professional Certificate",
+      "provider": "Coursera / Google",
+      "duration": "6 months (8 hrs/week)",
+      "prerequisitesMissing": ["None"],
+      "whyRecommended": "Covers end-to-end data pipelines, SQL queries, R/Python scripting, and Tableau visualization dashboards."
+    },
+    {
+      "step": 2,
+      "courseId": "yt-01",
+      "title": "Python for Everybody - Full University Course",
+      "provider": "YouTube / freeCodeCamp",
+      "duration": "12 hours",
+      "prerequisitesMissing": ["None"],
+      "whyRecommended": "Free, university-grade introduction to Python data structures and Web Scraping."
+    },
+    {
+      "step": 3,
+      "courseId": "ai-01",
+      "title": "Machine Learning Specialization",
+      "provider": "Coursera / Stanford",
+      "duration": "3 months (9 hrs/week)",
+      "prerequisitesMissing": ["Python Data Analysis"],
+      "whyRecommended": "Bridges data analysis with predictive modeling using Scikit-Learn."
+    }
+  ],
+  "estimatedCompletionTimeline": "6 Months (at 10 hours/week)",
+  "careerAdvice": "Leverage your math background to excel in statistical hypothesis testing and A/B test analysis. Publish Kaggle notebooks showcasing real enterprise data cleaning."
+}

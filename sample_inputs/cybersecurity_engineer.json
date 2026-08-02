@@ -1,0 +1,31 @@
+{
+  "studentProfile": {
+    "name": "Elena Rostova",
+    "qualification": "B.Sc Information Technology",
+    "passoutYear": "2024",
+    "interestedField": "Cybersecurity & Ethical Hacking"
+  },
+  "diagnosticInput": {
+    "targetRole": {
+      "id": "cyber-security",
+      "title": "Cybersecurity & Ethical Hacking Specialist",
+      "description": "Protects digital assets, performs penetration tests, and enforces enterprise security posture."
+    },
+    "userSkills": {
+      "Python": 2,
+      "JavaScript / TypeScript": 1,
+      "HTML & Modern CSS": 2,
+      "Machine Learning Algorithms": 0,
+      "React / Next.js": 0,
+      "SQL & Database Design": 2,
+      "Git & GitHub": 2,
+      "PyTorch / TensorFlow": 0,
+      "Deep Learning & LLMs": 0,
+      "System Architecture & APIs": 2
+    },
+    "weeklyHours": 8,
+    "budgetPreference": "Paid",
+    "learningStyle": "Interactive Labs",
+    "promptQuery": "I want to transition into penetration testing and network security. Looking for industry certified courses."
+  }
+}

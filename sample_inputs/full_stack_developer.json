@@ -1,0 +1,31 @@
+{
+  "studentProfile": {
+    "name": "Marcus Vance",
+    "qualification": "BCA (Bachelor of Computer Applications)",
+    "passoutYear": "2025",
+    "interestedField": "Full-Stack Web Development"
+  },
+  "diagnosticInput": {
+    "targetRole": {
+      "id": "fullstack-dev",
+      "title": "Full-Stack Web Developer",
+      "description": "Builds scalable frontends and backends using React, Node.js, and modern cloud databases."
+    },
+    "userSkills": {
+      "Python": 1,
+      "JavaScript / TypeScript": 3,
+      "HTML & Modern CSS": 4,
+      "Machine Learning Algorithms": 0,
+      "React / Next.js": 2,
+      "SQL & Database Design": 2,
+      "Git & GitHub": 3,
+      "PyTorch / TensorFlow": 0,
+      "Deep Learning & LLMs": 0,
+      "System Architecture & APIs": 2
+    },
+    "weeklyHours": 15,
+    "budgetPreference": "Any",
+    "learningStyle": "Project-Based",
+    "promptQuery": "I know HTML, CSS, and basic JavaScript. I want a complete roadmap to master React, Node.js, PostgreSQL, and full-stack deployment."
+  }
+}

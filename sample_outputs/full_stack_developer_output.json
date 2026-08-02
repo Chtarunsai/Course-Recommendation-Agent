@@ -1,0 +1,52 @@
+{
+  "student": "Marcus Vance",
+  "targetRole": "Full-Stack Web Developer",
+  "readinessScore": 45,
+  "skillGapAnalysis": {
+    "JavaScript / TypeScript": { "current": 3, "required": 9, "gap": 6 },
+    "HTML & Modern CSS": { "current": 4, "required": 8, "gap": 4 },
+    "React / Next.js": { "current": 2, "required": 8, "gap": 6 },
+    "SQL & Database Design": { "current": 2, "required": 7, "gap": 5 },
+    "System Architecture & APIs": { "current": 2, "required": 7, "gap": 5 }
+  },
+  "recommendedCourseOrder": [
+    {
+      "step": 1,
+      "courseId": "yt-03",
+      "title": "HTML & CSS Full Course - Beginner to Pro",
+      "provider": "YouTube / Traversy Media",
+      "duration": "11 hours",
+      "prerequisitesMissing": ["None"],
+      "whyRecommended": "Strengthens modern CSS grid, flexbox, glassmorphic design systems, and responsive layout math."
+    },
+    {
+      "step": 2,
+      "courseId": "web-01",
+      "title": "The Complete Web Development Bootcamp",
+      "provider": "Udemy / Dr. Angela Yu",
+      "duration": "65 hours",
+      "prerequisitesMissing": ["JS DOM Manipulation"],
+      "whyRecommended": "Covers full-stack MERN (MongoDB, Express, React, Node.js) development with hands-on practice projects."
+    },
+    {
+      "step": 3,
+      "courseId": "web-02",
+      "title": "Full Stack Open - Deep Dive Into Modern Web",
+      "provider": "freeCodeCamp / Univ of Helsinki",
+      "duration": "12 weeks (10 hrs/week)",
+      "prerequisitesMissing": ["React basics", "Node APIs"],
+      "whyRecommended": "University-level mastery of TypeScript, GraphQL, Redux Toolkit, and Docker containerization."
+    },
+    {
+      "step": 4,
+      "courseId": "yt-05",
+      "title": "Git & GitHub Complete Course",
+      "provider": "YouTube / Fireship",
+      "duration": "1 hour",
+      "prerequisitesMissing": ["CLI Terminal commands"],
+      "whyRecommended": "Essential git rebase, branching strategies, and CI/CD actions for team codebases."
+    }
+  ],
+  "estimatedCompletionTimeline": "4.5 Months (at 15 hours/week)",
+  "careerAdvice": "Deploy 2 full-stack SaaS apps to Vercel/Render with authenticated JWT logins, database migrations, and clean UI animations to stand out to engineering leads."
+}

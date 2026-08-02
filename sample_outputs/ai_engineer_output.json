@@ -1,0 +1,52 @@
+{
+  "student": "Alex Rivera",
+  "targetRole": "AI & Machine Learning Engineer",
+  "readinessScore": 32,
+  "skillGapAnalysis": {
+    "Python": { "current": 3, "required": 8, "gap": 5 },
+    "Machine Learning Algorithms": { "current": 1, "required": 8, "gap": 7 },
+    "PyTorch / TensorFlow": { "current": 0, "required": 8, "gap": 8 },
+    "Deep Learning & LLMs": { "current": 0, "required": 7, "gap": 7 },
+    "SQL & Database Design": { "current": 2, "required": 6, "gap": 4 }
+  },
+  "recommendedCourseOrder": [
+    {
+      "step": 1,
+      "courseId": "yt-01",
+      "title": "Python for Everybody - Full University Course",
+      "provider": "YouTube / freeCodeCamp",
+      "duration": "12 hours",
+      "prerequisitesMissing": ["None"],
+      "whyRecommended": "Establishes essential Python data structures, OOP principles, and clean syntax needed before touching machine learning libraries."
+    },
+    {
+      "step": 2,
+      "courseId": "ai-01",
+      "title": "Machine Learning Specialization",
+      "provider": "Coursera / Stanford (Andrew Ng)",
+      "duration": "3 months (9 hrs/week)",
+      "prerequisitesMissing": ["Python proficiency", "Linear Algebra fundamentals"],
+      "whyRecommended": "Provides mathematical foundations of supervised learning, decision trees, logistic regression, and regularization."
+    },
+    {
+      "step": 3,
+      "courseId": "ai-02",
+      "title": "Deep Learning Specialization",
+      "provider": "DeepLearning.AI",
+      "duration": "4 months (10 hrs/week)",
+      "prerequisitesMissing": ["Vectorization", "Basic Neural Networks"],
+      "whyRecommended": "Teaches deep neural nets, CNNs for computer vision, Transformers, and hyperparameter tuning in PyTorch."
+    },
+    {
+      "step": 4,
+      "courseId": "yt-04",
+      "title": "Neural Networks: Zero to Hero",
+      "provider": "YouTube / Andrej Karpathy",
+      "duration": "20 hours (10 lectures)",
+      "prerequisitesMissing": ["PyTorch basics", "Backpropagation concepts"],
+      "whyRecommended": "Builds backpropagation, micrograd, and GPT architecture from scratch in pure Python for deep algorithmic mastery."
+    }
+  ],
+  "estimatedCompletionTimeline": "5.5 to 6 Months (at 12 hours/week)",
+  "careerAdvice": "Focus heavily on building 2 GitHub repositories: 1 custom neural network built from scratch (micrograd style) and 1 fine-tuned Open-Source LLM (RAG pipeline) to demonstrate production readiness to AI recruiters."
+}

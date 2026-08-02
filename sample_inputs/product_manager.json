@@ -1,0 +1,31 @@
+{
+  "studentProfile": {
+    "name": "David Chen",
+    "qualification": "BBA / MBA Business Administration",
+    "passoutYear": "2023",
+    "interestedField": "UI/UX & Product Design"
+  },
+  "diagnosticInput": {
+    "targetRole": {
+      "id": "uiux-designer",
+      "title": "UI/UX & Product Design Lead",
+      "description": "Crafts user journeys, interactive wireframes, and design systems for enterprise software."
+    },
+    "userSkills": {
+      "Python": 0,
+      "JavaScript / TypeScript": 0,
+      "HTML & Modern CSS": 2,
+      "Machine Learning Algorithms": 0,
+      "React / Next.js": 0,
+      "SQL & Database Design": 1,
+      "Git & GitHub": 1,
+      "PyTorch / TensorFlow": 0,
+      "Deep Learning & LLMs": 0,
+      "System Architecture & APIs": 1
+    },
+    "weeklyHours": 10,
+    "budgetPreference": "Any",
+    "learningStyle": "Visual & Case Studies",
+    "promptQuery": "I have no coding experience. I want to learn Figma, UX Research, and Product Prototyping to land a UI/UX Product Designer role."
+  }
+}
